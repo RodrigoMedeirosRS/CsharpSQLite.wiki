@@ -1,5 +1,3 @@
-# Automatic Migrations
-
 Code changes. Sometimes you need to associate new values with tables (entities) after the database has already been deployed and used for some time.
 
 Thanks to the relational model, entities in the database can have values associated with them simply by adding new tables and relating those new tables to the entity.
