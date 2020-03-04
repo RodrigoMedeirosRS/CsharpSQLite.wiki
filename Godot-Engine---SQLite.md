@@ -7,7 +7,7 @@ The library is compatible with this targets platforms export:
 * Windows
 * Android
 
-I don't have Mac, so i can't teste it into this platform. Sorry.
+I don't have Mac, so i can't teste into it. Sorry.
 
 ## Including into Your Project
 
