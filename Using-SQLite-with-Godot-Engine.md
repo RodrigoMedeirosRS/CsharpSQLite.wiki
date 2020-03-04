@@ -1,5 +1,3 @@
-# Godot Engine + SQLite = <3
-
 This library is done entirely in C#, so you will need the Mono Version of Godot Engine. They can be found here: https://godotengine.org/download/
 
 The library is compatible with this targets platforms export:
