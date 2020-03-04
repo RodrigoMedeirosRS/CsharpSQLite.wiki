@@ -64,5 +64,3 @@ public static IEnumerable<Val> QueryVals (SQLiteConnection db, Stock stock)
 ```		
 
 Updates must be performed manually using the `Execute` method of `SQLiteConnection`.
-
-[How to Contribute](wiki/How-to-Contribute)
