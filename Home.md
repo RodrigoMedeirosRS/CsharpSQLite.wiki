@@ -1,6 +1,6 @@
 Welcome to SQLiteSharp-NET the full portable SQLite library.
 
-* [Getting Started](wiki/GettingStarted)
+* [Getting Started](wiki/Getting-Started)
 * [FAQ](wiki/FAQ)
 * [Using the Async API](wiki/Asynchronous-API)
 * [Using SQLiteSharp-NET with Godot Engine](wiki/Using-SQLite-with-Godot-Engine)
