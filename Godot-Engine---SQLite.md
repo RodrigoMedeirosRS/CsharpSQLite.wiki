@@ -10,7 +10,7 @@ This library is done entirely in C#, so you will need the Mono Version of Godot 
 4. Add a "using SQLite" to you CS file and be happy.
 
 ## Example:
-Here is a simples script sample:
+Here is a script sample:
 
 ```c#
 using System;
