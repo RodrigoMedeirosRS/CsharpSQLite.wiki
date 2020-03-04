@@ -1,11 +1,12 @@
-Welcome to sqlite-net, the simple and fast ORM and sqlite driver.
+Welcome to SQLiteSharp-NET the full portable SQLite library.
 
 * [Getting Started](wiki/GettingStarted)
 * [FAQ](wiki/FAQ)
-* [How to Contribute](wiki/How-to-Contribute)
 * [Using the Async API](wiki/Asynchronous-API)
-* [Using sqlite-net with Metro-style](wiki/Using-SQLite-with-Metro-Style-(Windows-Store)-Applications)
+* [Using SQLiteSharp-NET with Godot Engine](wiki/Using-SQLite-with-Godot-Engine)
+* [Using SQLiteSharp-NET with Metro-style](wiki/Using-SQLite-with-Metro-Style-(Windows-Store)-Applications)
 * [Features](wiki/Features)
   - [Transactions](wiki/Transactions)
   - [Automatic Migrations](wiki/AutomaticMigrations)
 * [Performance](wiki/Performance)
+* [How to Contribute](wiki/How-to-Contribute)
