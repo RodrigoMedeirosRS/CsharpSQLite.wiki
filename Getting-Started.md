@@ -1,4 +1,4 @@
-**SQLiteSharp-NET** is designed to make working with sqlite very easy in a .NET environment.	
+**SQLiteSharp-NET** is designed to make working with sqlite very easy in a Godot Engine, Mono and .NET environment.	
 		 
 The library contains simple attributes that you can use to control the construction of tables. In a simple stock program, you might use:		
 
