@@ -1,5 +1,3 @@
-# How to Contribute
-
 We want contributions. We need contributions. You should contribute!
 
 If you find a bug, then follow these easy steps:
