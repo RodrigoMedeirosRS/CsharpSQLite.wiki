@@ -2,6 +2,13 @@
 
 This library is done entirely in C#, so you will need the Mono Version of Godot Engine. They can be found here: https://godotengine.org/download/
 
+The library is compatible with export target's:
+* Linux
+* Windows
+* Android
+
+I don't have Mac, so i can't teste it into this platform. Sorry.
+
 ## Including into Your Project
 
 1. Copy the entire folder System.Data.SQLite into you game project root folder
