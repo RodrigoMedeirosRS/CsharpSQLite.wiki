@@ -6,7 +6,7 @@ Welcome to SQLiteSharp-NET the full portable SQLite library.
 * [Using SQLiteSharp-NET with Metro-style](wiki/Using-SQLite-with-Metro-Style-(Windows-Store)-Applications)
 * [Features](wiki/Features)
   - [Transactions](wiki/Transactions)
-  - [Automatic Migrations](wiki/AutomaticMigrations)
+  - [Automatic Migrations](wiki/Automatic-Migrations)
 * [Performance](wiki/Performance)
 * [FAQ](wiki/FAQ)
 * [How to Contribute](wiki/How-to-Contribute)
