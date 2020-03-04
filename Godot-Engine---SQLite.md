@@ -2,7 +2,7 @@
 
 This library is done entirely in C#, so you will need the Mono Version of Godot Engine. They can be found here: https://godotengine.org/download/
 
-The library is compatible with this target platforms export:
+The library is compatible with this targets platforms export:
 * Linux
 * Windows
 * Android
