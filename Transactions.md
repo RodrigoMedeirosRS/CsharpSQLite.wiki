@@ -1,5 +1,3 @@
-# Transactions
-
 Library supports nested transactions. They are available both in synchronous and asynchronous API.
 
 ## Synchronous API
