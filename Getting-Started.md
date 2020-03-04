@@ -65,4 +65,4 @@ public static IEnumerable<Val> QueryVals (SQLiteConnection db, Stock stock)
 
 Updates must be performed manually using the `Execute` method of `SQLiteConnection`.
 
-[Next](wiki/Using-SQLite-with-Godot-Engine)
+[Next](SQLiteSharp-NET/wiki/Using-SQLite-with-Godot-Engine)
